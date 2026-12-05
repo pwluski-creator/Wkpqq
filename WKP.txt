@@ -1,0 +1,24 @@
+! Title: Wykop.pl custom filters for Vivaldi Mobile
+! Expires: 7 days
+
+! --- Blokowanie popularnych sieci reklamowych i skryptów śledzących ---
+||googlesyndication.com^$domain=wykop.pl
+||doubleclick.net^$domain=wykop.pl
+||adnxs.com^$domain=wykop.pl
+||criteo.com^$domain=wykop.pl
+||rubiconproject.com^$domain=wykop.pl
+||pubmatic.com^$domain=wykop.pl
+||openx.net^$domain=wykop.pl
+||taboola.com^$domain=wykop.pl
+||outbrain.com^$domain=wykop.pl
+||gemius.pl^$domain=wykop.pl
+
+! --- Ukrywanie zewnętrznych ramek reklamowych i kontenerów ---
+wykop.pl##iframe[src*="doubleclick.net"]
+wykop.pl##iframe[src*="googlesyndication.com"]
+wykop.pl##iframe[src*="ad"]
+wykop.pl##div[id^="div-gpt-ad"]
+wykop.pl##div[class*="banner-ad"]
+wykop.pl##div[class*="ad-slot"]
+wykop.pl##div[class*="sponsored"]
+wykop.pl##article[class*="sponsored"]
